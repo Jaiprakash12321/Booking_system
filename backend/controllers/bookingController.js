@@ -4,7 +4,7 @@ import Booking from "../models/Booking.js";
 export const createBooking = async (req, res) => {
     try {
         const { eventId, seats } = req.body;
-
+        console.log(req.body);
         if (!eventId || !seats || seats.length === 0) {
             return res.status(400).json({ message: "Event and seats are required" });
         }
